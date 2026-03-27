@@ -24,4 +24,3 @@ test("invalid Login credentials test", async ({ page }) => {
   await page.click('#login');
   const errorMsg = await page.locator('.toast-message').textContent();
   expect(errorMsg).toContain('Incorrect email or password.');
-});
